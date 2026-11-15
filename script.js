@@ -336,7 +336,7 @@ const ITERATED = [];
 const BUNCH_OF_DASHES = "-------------------------------------------------------------------------------------------------------";
 const VERSION_1_0 = BUNCH_OF_DASHES + `
 
-Verze 1.0 "Release" - ????
+Verze 1.0 "Release" - neděle 15.11.2026
     - 6 dolů:
         1. důl Dukla - Havířov, Dolní Suchá
         2. důl Lazy - Orlová, Lazy
