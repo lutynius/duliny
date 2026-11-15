@@ -2,7 +2,7 @@
 Duliny jsou jednoduchý kvíz na moravskoslezské doly, např. v Ostravě, Orlové, Rychvaldě, Karviné, atd.
 
 ## The Game Link
-🌐 
+🌐 https://lutynius.github.io/duliny/
 
 ## License & Attribution
 
