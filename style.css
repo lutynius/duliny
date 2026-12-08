@@ -66,11 +66,13 @@ button {
 
 #colorscheme-settings {
     width: 100%;
-    height: 100%;
+    min-height: 100vh;
     display: none;
     flex-direction: column;
-    justify-content: center;
+    justify-content: flex-start;
     align-items: center;
+    gap: 1.25rem;
+    padding: 5rem 2vw 3rem 2vw;
     background-color: antiquewhite;
 }
 
@@ -80,14 +82,16 @@ button {
     left: 2%;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     font-size: 2rem;
-    border: 2px solid black;
+    border: 0.125rem solid black;
     cursor: pointer;
 }
 
 #colorscheme-settings section {
     width: 100%;
-    flex: 1;
+    min-height: 4rem;
     display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
     justify-content: center;
     align-items: center;
 }
@@ -95,19 +99,20 @@ button {
 #colorscheme-settings button {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     font-size: 2rem;
-    border: 2px solid black;
+    border: 0.125rem solid black;
     margin-left: 3%;
     cursor: pointer;
 }
 
 .colorscheme-title {
-    margin-left: 2%;
+    margin: 0 2%;
 }
 
 .showcase-colors {
-    width: 5%;
-    height: 70%;
-    border: 4px solid black;
+    width: 3.5rem;
+    height: 3.5rem;
+    flex-shrink: 0;
+    border: 0.25rem solid black;
 }
 
 #tricolor-color-1 {background-color: red;}
@@ -129,6 +134,32 @@ button {
 #blud-color-1 {background-color: cornflowerblue;}
 #blud-color-2 {background-color: dodgerblue;}
 #blud-color-3 {background-color: royalblue;}
+
+#brevipartyon-color-1 {background-color: hotpink;}
+#brevipartyon-color-2 {background-color: lime;}
+#brevipartyon-color-3 {background-color: gold;}
+
+#follicupartyon-color-1 {background-color: gold;}
+#follicupartyon-color-2 {background-color: goldenrod;}
+#follicupartyon-color-3 {background-color: limegreen;}
+
+/* Modernita: crimson, lime, cyan*/
+/* Archeita: darkred, green, darkblue*/
+/* Teatria: firebrick, forestgreen, dodgerblue*/
+
+/* the threedom: */
+
+#modernita-color-1 {background-color: crimson;}
+#modernita-color-2 {background-color: lime;}
+#modernita-color-3 {background-color: cyan;}
+
+#archeita-color-1 {background-color: darkred;}
+#archeita-color-2 {background-color: green;}
+#archeita-color-3 {background-color: darkblue;}
+
+#teatria-color-1 {background-color: firebrick;}
+#teatria-color-2 {background-color: forestgreen;}
+#teatria-color-3 {background-color: dodgerblue;}
 
 /*----------------------------------------------------------------*/
 

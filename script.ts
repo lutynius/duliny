@@ -16,6 +16,11 @@ const SET_TRIUMVIRATE_BUTTON = document.getElementById("set-triumvirate-button")
 const SET_LIGHT_BUTTON = document.getElementById("set-light-button") as HTMLButtonElement;
 const SET_DARK_BUTTON = document.getElementById("set-dark-button") as HTMLButtonElement;
 const SET_BLUD_BUTTON = document.getElementById("set-blud-button") as HTMLButtonElement;
+const SET_BREVIPARTYON_BUTTON = document.getElementById("set-brevipartyon-button") as HTMLButtonElement;
+const SET_FOLLICUPARTYON_BUTTON = document.getElementById("set-follicupartyon-button") as HTMLButtonElement;
+const SET_MODERNITA_BUTTON = document.getElementById("set-modernita-button") as HTMLButtonElement;
+const SET_ARCHEITA_BUTTON = document.getElementById("set-archeita-button") as HTMLButtonElement;
+const SET_TEATRIA_BUTTON = document.getElementById("set-teatria-button") as HTMLButtonElement;
 const COLORSCHEME_TITLES = document.querySelectorAll(".colorscheme-titles");
 const COLORSCHEME_TO_MAIN_MENU_BUTTON = document.getElementById("colorscheme-to-main-menu-button") as HTMLButtonElement;
 const TRICOLOR_TITLE = document.getElementById("tricolor-title") as HTMLHeadingElement;
@@ -23,6 +28,11 @@ const TRIUMVIRATE_TITLE = document.getElementById("triumvirate-title") as HTMLHe
 const LIGHT_TITLE = document.getElementById("light-title") as HTMLHeadingElement;
 const DARK_TITLE = document.getElementById("dark-title") as HTMLHeadingElement;
 const BLUD_TITLE = document.getElementById("blud-title") as HTMLHeadingElement;
+const BREVIPARTYON_TITLE = document.getElementById("brevipartyon-title") as HTMLHeadingElement;
+const FOLLICUPARTYON_TITLE = document.getElementById("follicupartyon-title") as HTMLHeadingElement;
+const MODERNITA_TITLE = document.getElementById("modernita-title") as HTMLHeadingElement;
+const ARCHEITA_TITLE = document.getElementById("archeita-title") as HTMLHeadingElement;
+const TEATRIA_TITLE = document.getElementById("teatria-title") as HTMLHeadingElement;
 
 const CHANGELOG = document.getElementById("changelog") as HTMLDivElement;
 const UPDATELOG_TEXT = document.getElementById("updatelog-text") as HTMLParagraphElement;
@@ -63,6 +73,11 @@ SET_TRIUMVIRATE_BUTTON.addEventListener("click", () => setColorScheme("triumvira
 SET_LIGHT_BUTTON.addEventListener("click", () => setColorScheme("light"));
 SET_DARK_BUTTON.addEventListener("click", () => setColorScheme("dark"));
 SET_BLUD_BUTTON.addEventListener("click", () => setColorScheme("blud"));
+SET_BREVIPARTYON_BUTTON.addEventListener("click", () => setColorScheme("brevipartyon"));
+SET_FOLLICUPARTYON_BUTTON.addEventListener("click", () => setColorScheme("follicupartyon"));
+SET_MODERNITA_BUTTON.addEventListener("click", () => setColorScheme("modernita"));
+SET_ARCHEITA_BUTTON.addEventListener("click", () => setColorScheme("archeita"));
+SET_TEATRIA_BUTTON.addEventListener("click", () => setColorScheme("teatria"));
 
 SUBMIT_BUTTON.addEventListener("click", submitAnswer);
 
@@ -290,6 +305,146 @@ function setColorScheme(colorScheme: string): void {
         SCORE.style.color = "black";
         PERCENT.style.color = "black";
     }
+    else if (colorScheme == "brevipartyon"){
+        MAIN_MENU.style.backgroundColor = "hotpink";
+        MAIN_MENU_CONTAINER.style.backgroundColor = "white";
+        MAIN_MENU_TITLE.style.color = "black";
+        MAIN_MENU_SUBTITLE.style.color = "black";
+        COLORSCHEME_SETTINGS.style.backgroundColor = "hotpink";
+        CHANGELOG.style.backgroundColor = "white";
+        START_BUTTON.style.backgroundColor = "hotpink";
+        COLORSCHEME_BUTTON.style.backgroundColor = "lime";
+        CHANGELOG_BUTTON.style.backgroundColor = "gold";
+        TRICOLOR_TITLE.style.color = "black";
+        TRIUMVIRATE_TITLE.style.color = "black";
+        LIGHT_TITLE.style.color = "black";
+        DARK_TITLE.style.color = "black";
+        BLUD_TITLE.style.color = "black";
+        HEADER.style.backgroundColor = "hotpink";
+        QUESTION_TEXT.style.color = "black";
+        COPYRIGHT.style.color = "black";
+        MAIN.style.backgroundColor = "lime";
+        FOOTER.style.backgroundColor = "gold";
+        FOOT_TITLE.style.color = "black";
+        END_RESULTS.style.backgroundColor = "white";
+        END_TITLE.style.color = "black";
+        END_SUBTITLE.style.color = "black";
+        END_LETITLE.style.color = "black";
+        SCORE.style.color = "black";
+        PERCENT.style.color = "black";
+    }
+    else if (colorScheme == "follicupartyon"){
+        MAIN_MENU.style.backgroundColor = "gold";
+        MAIN_MENU_CONTAINER.style.backgroundColor = "white";
+        MAIN_MENU_TITLE.style.color = "black";
+        MAIN_MENU_SUBTITLE.style.color = "black";
+        COLORSCHEME_SETTINGS.style.backgroundColor = "gold";
+        CHANGELOG.style.backgroundColor = "white";
+        START_BUTTON.style.backgroundColor = "gold";
+        COLORSCHEME_BUTTON.style.backgroundColor = "goldenrod";
+        CHANGELOG_BUTTON.style.backgroundColor = "limegreen";
+        TRICOLOR_TITLE.style.color = "black";
+        TRIUMVIRATE_TITLE.style.color = "black";
+        LIGHT_TITLE.style.color = "black";
+        DARK_TITLE.style.color = "black";
+        BLUD_TITLE.style.color = "black";
+        HEADER.style.backgroundColor = "gold";
+        QUESTION_TEXT.style.color = "black";
+        COPYRIGHT.style.color = "black";
+        MAIN.style.backgroundColor = "goldenrod";
+        FOOTER.style.backgroundColor = "limegreen";
+        FOOT_TITLE.style.color = "black";
+        END_RESULTS.style.backgroundColor = "white";
+        END_TITLE.style.color = "black";
+        END_SUBTITLE.style.color = "black";
+        END_LETITLE.style.color = "black";
+        SCORE.style.color = "black";
+        PERCENT.style.color = "black";
+    }
+    else if (colorScheme == "modernita"){
+        MAIN_MENU.style.backgroundColor = "crimson";
+        MAIN_MENU_CONTAINER.style.backgroundColor = "white";
+        MAIN_MENU_TITLE.style.color = "black";
+        MAIN_MENU_SUBTITLE.style.color = "black";
+        COLORSCHEME_SETTINGS.style.backgroundColor = "crimson";
+        CHANGELOG.style.backgroundColor = "white";
+        START_BUTTON.style.backgroundColor = "crimson";
+        COLORSCHEME_BUTTON.style.backgroundColor = "lime";
+        CHANGELOG_BUTTON.style.backgroundColor = "cyan";
+        TRICOLOR_TITLE.style.color = "black";
+        TRIUMVIRATE_TITLE.style.color = "black";
+        LIGHT_TITLE.style.color = "black";
+        DARK_TITLE.style.color = "black";
+        BLUD_TITLE.style.color = "black";
+        HEADER.style.backgroundColor = "crimson";
+        QUESTION_TEXT.style.color = "black";
+        COPYRIGHT.style.color = "black";
+        MAIN.style.backgroundColor = "lime";
+        FOOTER.style.backgroundColor = "cyan";
+        FOOT_TITLE.style.color = "black";
+        END_RESULTS.style.backgroundColor = "white";
+        END_TITLE.style.color = "black";
+        END_SUBTITLE.style.color = "black";
+        END_LETITLE.style.color = "black";
+        SCORE.style.color = "black";
+        PERCENT.style.color = "black";
+    }
+    else if (colorScheme == "archeita"){
+        MAIN_MENU.style.backgroundColor = "darkred";
+        MAIN_MENU_CONTAINER.style.backgroundColor = "white";
+        MAIN_MENU_TITLE.style.color = "black";
+        MAIN_MENU_SUBTITLE.style.color = "black";
+        COLORSCHEME_SETTINGS.style.backgroundColor = "darkred";
+        CHANGELOG.style.backgroundColor = "white";
+        START_BUTTON.style.backgroundColor = "darkred";
+        COLORSCHEME_BUTTON.style.backgroundColor = "green";
+        CHANGELOG_BUTTON.style.backgroundColor = "darkblue";
+        TRICOLOR_TITLE.style.color = "black";
+        TRIUMVIRATE_TITLE.style.color = "black";
+        LIGHT_TITLE.style.color = "black";
+        DARK_TITLE.style.color = "black";
+        BLUD_TITLE.style.color = "black";
+        HEADER.style.backgroundColor = "darkred";
+        QUESTION_TEXT.style.color = "black";
+        COPYRIGHT.style.color = "black";
+        MAIN.style.backgroundColor = "green";
+        FOOTER.style.backgroundColor = "darkblue";
+        FOOT_TITLE.style.color = "black";
+        END_RESULTS.style.backgroundColor = "white";
+        END_TITLE.style.color = "black";
+        END_SUBTITLE.style.color = "black";
+        END_LETITLE.style.color = "black";
+        SCORE.style.color = "black";
+        PERCENT.style.color = "black";
+    }
+    else if (colorScheme == "teatria"){
+        MAIN_MENU.style.backgroundColor = "firebrick";
+        MAIN_MENU_CONTAINER.style.backgroundColor = "white";
+        MAIN_MENU_TITLE.style.color = "black";
+        MAIN_MENU_SUBTITLE.style.color = "black";
+        COLORSCHEME_SETTINGS.style.backgroundColor = "firebrick";
+        CHANGELOG.style.backgroundColor = "white";
+        START_BUTTON.style.backgroundColor = "firebrick";
+        COLORSCHEME_BUTTON.style.backgroundColor = "forestgreen";
+        CHANGELOG_BUTTON.style.backgroundColor = "dodgerblue";
+        TRICOLOR_TITLE.style.color = "black";
+        TRIUMVIRATE_TITLE.style.color = "black";
+        LIGHT_TITLE.style.color = "black";
+        DARK_TITLE.style.color = "black";
+        BLUD_TITLE.style.color = "black";
+        HEADER.style.backgroundColor = "firebrick";
+        QUESTION_TEXT.style.color = "black";
+        COPYRIGHT.style.color = "black";
+        MAIN.style.backgroundColor = "forestgreen";
+        FOOTER.style.backgroundColor = "dodgerblue";
+        FOOT_TITLE.style.color = "black";
+        END_RESULTS.style.backgroundColor = "white";
+        END_TITLE.style.color = "black";
+        END_SUBTITLE.style.color = "black";
+        END_LETITLE.style.color = "black";
+        SCORE.style.color = "black";
+        PERCENT.style.color = "black";
+    }
     else {
         console.log("ERROR: String argument in setColorScheme(string) method not valid.")
     }
@@ -365,6 +520,12 @@ const ZOFIE = new Question("Co je tohle za důl v Porembě?",
     ]
 ); TO_BE_ITERATED.push(ZOFIE);
 
+const FRANTISEK = new Question("Co je tohle za důl v Horní Suché?",
+    "images/frantisek.png", [
+        "františek", "frantisek", "franta", "ferenc", "fantišek"
+    ]
+); TO_BE_ITERATED.push(FRANTISEK);
+
 const maxScore: number = TO_BE_ITERATED.length;
 
 console.log(TO_BE_ITERATED)
@@ -375,6 +536,22 @@ const ITERATED: Array<Question> = [];
 //***********************************************************/
 
 const BUNCH_OF_DASHES: string = "-------------------------------------------------------------------------------------------------------";
+
+const VERSION_1_1: string = BUNCH_OF_DASHES + `
+
+Verze 1.1 "Larp" - úterý 8.12.2026
+    Novinky:
+        - Přidal jsem býv. důl František z Horní Suché, i přesto že jsem tam nikdy nebyl, hence larp 
+        - Přidal jsem všechna barevná schémata:
+            - Brevipartyon (Namestys 1.5)
+            - Folikupartyon (Namestys 1.6)
+            - Modernita (Parkosad 1.5)
+            - Archeita (Parkosad 1.5)
+            - Čajotria (Parkosad 1.5)
+    Změny:
+        - Namísto "důl" je nyní "býv. důl", jelikož ty doly už nefungují
+
+`;
 
 const VERSION_1_0: string = BUNCH_OF_DASHES + `
 
@@ -396,7 +573,7 @@ Verze 1.0 "Release" - neděle 15.11.2026
         5. blud (cornflowerblue, dodgerblue, royalblue)
 `;
 
-const LOG: string = VERSION_1_0;
+const LOG: string = VERSION_1_1 + VERSION_1_0;
 
 UPDATELOG_TEXT.textContent = LOG;
 
