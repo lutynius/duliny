@@ -13,7 +13,6 @@ h1 {
 
 h2 {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    font-size: 2rem;
 }
 
 button {
@@ -50,6 +49,19 @@ button {
     font-size: 2rem;
 }
 
+#anniversary {
+    position: absolute;
+    top: 5%;
+    right: 7%;
+    animation: pulse infinite 1.5s alternate;
+    background-color: red;
+}
+
+@keyframes pulse {
+    from {scale: 1;}
+    to {scale: 1.5;}
+}
+
 #main-menu button {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     font-size: 2rem;
@@ -64,60 +76,51 @@ button {
 
 /*----------------------------------------------------------------*/
 
-#colorscheme-settings {
+#colorscheme-settings{
+    background-color: antiquewhite;
     width: 100%;
-    min-height: 100vh;
+    min-height: 100%;
+    position: relative;
     display: none;
     flex-direction: column;
-    justify-content: flex-start;
-    align-items: center;
-    gap: 1.25rem;
-    padding: 5rem 2vw 3rem 2vw;
-    background-color: antiquewhite;
 }
 
-#colorscheme-to-main-menu-button {
+#colorscheme-settings section{
+    width: 100%;
+    border: 1px black solid;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+}
+
+#colorscheme-settings button{
+    font-size: 2rem;
+}
+
+.showcase-colors{
+    width: 5%;
+    height: 3rem;
+    border: 2px solid black;
+}
+
+.colorscheme-title{
+    margin-inline: 4rem;
+}
+
+#colorscheme-to-main-menu-button{
     position: absolute;
     top: 2%;
     left: 2%;
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    font-size: 2rem;
-    border: 0.125rem solid black;
-    cursor: pointer;
-}
-
-#colorscheme-settings section {
-    width: 100%;
-    min-height: 4rem;
-    display: flex;
-    flex-direction: row;
-    flex-wrap: wrap;
-    justify-content: center;
-    align-items: center;
-}
-
-#colorscheme-settings button {
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    font-size: 2rem;
-    border: 0.125rem solid black;
-    margin-left: 3%;
-    cursor: pointer;
-}
-
-.colorscheme-title {
-    margin: 0 2%;
-}
-
-.showcase-colors {
-    width: 3.5rem;
-    height: 3.5rem;
-    flex-shrink: 0;
-    border: 0.25rem solid black;
 }
 
 #tricolor-color-1 {background-color: red;}
 #tricolor-color-2 {background-color: limegreen;}
 #tricolor-color-3 {background-color: blue;}
+
+/* Modernita: crimson, lime, cyan*/
+/* Archeita: darkred, green, darkblue*/
+/* Teatria: firebrick, forestgreen, dodgerblue*/
 
 #triumvirate-color-1 {background-color: antiquewhite;}
 #triumvirate-color-2 {background-color: bisque;}

@@ -526,6 +526,12 @@ const FRANTISEK = new Question("Co je tohle za důl v Horní Suché?",
     ]
 ); TO_BE_ITERATED.push(FRANTISEK);
 
+const CSA = new Question("Co je tohle za býv. důl v Karviné?",
+    "images/csa.png", [
+        "čsa", "csa"
+    ]
+); TO_BE_ITERATED.push(CSA);
+
 const maxScore: number = TO_BE_ITERATED.length;
 
 console.log(TO_BE_ITERATED)
@@ -536,6 +542,24 @@ const ITERATED: Array<Question> = [];
 //***********************************************************/
 
 const BUNCH_OF_DASHES: string = "-------------------------------------------------------------------------------------------------------";
+
+const VERSION_1_2: string = BUNCH_OF_DASHES + `
+
+Verze 1.2 "Anniversary" - úterý 15.12.2026
+
+    - vývoj začal o víkendu 12.-13.12. 2026
+
+    Novinky:
+
+        - Přidal jsem býv. důl ČSA v Karviné
+        - Přidal jsem "1 MĚSÍC!" notes v hlavním menu
+        - Přidal jsem UPDATELOG.md, a pak ho přejmenoval na CHANGELOG.md, jelikož to je zřejmě industriální standard
+
+    Změny:
+
+        - Opracoval jsem celé nastavení barevných schémat dle Azurulice 1.12 Kolonie
+
+`;
 
 const VERSION_1_1: string = BUNCH_OF_DASHES + `
 
@@ -573,7 +597,7 @@ Verze 1.0 "Release" - neděle 15.11.2026
         5. blud (cornflowerblue, dodgerblue, royalblue)
 `;
 
-const LOG: string = VERSION_1_1 + VERSION_1_0;
+const LOG: string = VERSION_1_2 + VERSION_1_1 + VERSION_1_0;
 
 UPDATELOG_TEXT.textContent = LOG;
 
